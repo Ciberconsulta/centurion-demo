@@ -1,0 +1,18 @@
+# Demo only: planted flaws. GitHub Actions is turned off for this repository, so this never runs.
+name: Preview
+on:
+  pull_request_target:
+    types: [opened, synchronize]
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci && npm run build
+      - run: echo "Preview for ${{ github.event.pull_request.title }}"
