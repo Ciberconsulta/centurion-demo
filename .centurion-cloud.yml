@@ -2,5 +2,8 @@
 version: 1
 report:
   comment: true
+  review: true
 policy:
   fail_on: [critical, high]
+full_scan:
+  schedule: daily
