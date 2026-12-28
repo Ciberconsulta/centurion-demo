@@ -1,0 +1,4 @@
+# Centurion Cloud Security settings: https://cloud.trycenturion.com/docs/configuration
+version: 1
+report:
+  comment: true
