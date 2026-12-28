@@ -1,0 +1,4 @@
+# Demo only: outdated versions pinned on purpose.
+Django==3.2.0
+requests==2.25.0
+PyYAML==5.3
